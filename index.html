@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kerala Furniture Mart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fafafa;
+}
+
+header {
+  background: #2b1d15;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #4a2f20;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+  background-size: cover;
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  margin: 15px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+.button {
+  background: #25D366;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+  display: inline-block;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.filter-buttons button {
+  margin: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: #4a2f20;
+  color: white;
+  cursor: pointer;
+}
+
+.about {
+  background: #eee;
+}
+
+footer {
+  background: #2b1d15;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Floating WhatsApp */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kerala Furniture Mart</h1>
+<p>Premium Teak Wood Furniture</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Luxury Teak Wood Furniture</h2>
+<p>Custom Made | Direct Factory Pricing</p>
+<a class="button" href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20want%20furniture%20details">Get Quote</a>
+</section>
+
+<section class="section" id="products">
+<h2>Our Products</h2>
+
+<div class="filter-buttons">
+<button onclick="filter('all')">All</button>
+<button onclick="filter('bed')">Beds</button>
+<button onclick="filter('sofa')">Sofas</button>
+<button onclick="filter('table')">Tables</button>
+</div>
+
+<div class="products">
+
+<div class="card bed">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<h3>Teak Bed</h3>
+<p>Premium strong wood</p>
+<a class="button" href="https://wa.me/91XXXXXXXXXX?text=Interested%20in%20Teak%20Bed">Get Quote</a>
+</div>
+
+<div class="card sofa">
+<img src="https://images.unsplash.com/photo-1616627981451-6a4b1f5b7d0d">
+<h3>Wood Sofa</h3>
+<p>Elegant & comfortable</p>
+<a class="button" href="https://wa.me/91XXXXXXXXXX?text=Interested%20in%20Sofa">Get Quote</a>
+</div>
+
+<div class="card table">
+<img src="https://images.unsplash.com/photo-1616627458770-3ec7c1a2c4d6">
+<h3>Dining Table</h3>
+<p>Family dining set</p>
+<a class="button" href="https://wa.me/91XXXXXXXXXX?text=Interested%20in%20Dining%20Table">Get Quote</a>
+</div>
+
+</div>
+</section>
+
+<section class="section about" id="about">
+<h2>About Us</h2>
+<p>Kerala Furniture Mart is a leading manufacturer of teak wood furniture based in Pondicherry. We provide beds, sofas, tables, chairs, and custom furniture across Kerala & Tamil Nadu.</p>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+<p>Pondicherry | Kerala | Tamil Nadu</p>
+<a class="button" href="https://wa.me/91XXXXXXXXXX">Chat on WhatsApp</a>
+</section>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX">💬</a>
+
+<footer>
+<p>© 2026 Kerala Furniture Mart</p>
+</footer>
+
+<script>
+function filter(category) {
+  let cards = document.querySelectorAll('.card');
+  cards.forEach(card => {
+    if (category === 'all' || card.classList.contains(category)) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
