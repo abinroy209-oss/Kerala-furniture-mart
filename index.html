@@ -6,7 +6,16 @@
 <title>Kerala Furniture Mart</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<script>
+function openLightbox(src) {
+  document.getElementById('lightbox').style.display = 'flex';
+  document.getElementById('lightbox-img').src = src;
+}
 
+document.getElementById('lightbox').onclick = function() {
+  this.style.display = 'none';
+}
+</script>
 <style>
 body {
   font-family: 'Poppins', sans-serif;
